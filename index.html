@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chọn món cho Hộp Tết nhà 30Shine</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ==== Nhận diện báo cáo 30Shine — token màu, chữ, thành phần. Dán nguyên khối vào <style> của trang. ==== */
+:root{
+  color-scheme: light;
+  /* Thương hiệu */
+  --navy:#133880;          /* màu logo 30Shine: thanh đầu trang, tiêu đề, điểm nhấn */
+  --navy-dam:#082661;      /* navy đậm: hover, chữ trên nền nhạt */
+  --xanh:#3466c7;          /* xanh 30Shine sáng: biểu đồ, liên kết */
+  --nhan:var(--navy);      /* màu nhấn dùng cho tiêu đề (đổi sang xanh sáng ở nền tối) */
+  /* Nền và chữ (xám ngả xanh theo logo) */
+  --nen-trang:#f4f7fb; --be-mat:#fcfdff; --nen-nhat:#e8f1ff; --nen-nhat-2:#d5e4fe;
+  --chu:#131b29; --chu-phu:#4b5361; --chu-mo:#7a818d; --vien:#dadee6;
+  --tren-navy:#ffffff;     /* chữ trên thanh navy */
+  /* Trạng thái (cố định, luôn đi kèm biểu tượng + nhãn) */
+  --tot:#0ca30c; --chu-tot:#006300; --canh-bao:#fab219; --nghiem-trong:#ec835a; --nguy-cap:#d03b3b;
+  /* Biểu đồ - thứ tự cố định, đã kiểm định mù màu (không đổi thứ tự) */
+  --s1:#3466c7; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948;
+  --luoi:#e4e8ef; --truc:#c4cad4;
+  /* Logo theo giao diện */
+  --logo-sang:block; --logo-toi:none;
+  /* Chữ */
+  --font: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --nhan:#84abf0; --xanh:#487cde;
+    --nen-trang:#080c14; --be-mat:#10151e; --nen-nhat:#172135; --nen-nhat-2:#1f2c46;
+    --chu:#f1f3f8; --chu-phu:#b8bec8; --chu-mo:#808691; --vien:#282e38;
+    --chu-tot:#0ca30c;
+    --s1:#487cde; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767;
+    --luoi:#232935; --truc:#3a414d; --logo-sang:none; --logo-toi:block;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --nhan:#84abf0; --xanh:#487cde;
+  --nen-trang:#080c14; --be-mat:#10151e; --nen-nhat:#172135; --nen-nhat-2:#1f2c46;
+  --chu:#f1f3f8; --chu-phu:#b8bec8; --chu-mo:#808691; --vien:#282e38;
+  --chu-tot:#0ca30c;
+  --s1:#487cde; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767;
+  --luoi:#232935; --truc:#3a414d; --logo-sang:none; --logo-toi:block;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--nen-trang);color:var(--chu);font:15px/1.6 var(--font);-webkit-font-smoothing:antialiased}
+.trang{max-width:1080px;margin:0 auto;padding-inline:max(16px,3vw);padding-block:0 48px}
+.logo-sang{display:var(--logo-sang)} .logo-toi{display:var(--logo-toi)}
+/* Đầu trang */
+.dau{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-block:20px;border-bottom:3px solid var(--navy)}
+.dau img{height:44px;width:auto}
+.dau .meta{display:flex;flex-wrap:wrap;gap:6px 16px;color:var(--chu-phu);font-size:13px}
+.nhan-noi-bo{border:1.5px solid currentColor;padding:1px 8px;font-weight:700;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--nhan)}
+h1{font-size:clamp(24px,3.2vw,34px);line-height:1.25;margin:28px 0 6px;color:var(--nhan);font-weight:700;text-wrap:balance}
+.phu-de{color:var(--chu-phu);margin:0 0 24px;max-width:70ch}
+h2{font-size:20px;margin:36px 0 12px;color:var(--nhan);font-weight:700;text-wrap:balance}
+h3{font-size:16px;margin:20px 0 8px;font-weight:600}
+p,li{max-width:72ch}
+/* Kết luận chính */
+.ket-luan{background:var(--nen-nhat);border-left:4px solid var(--navy);padding:16px 20px;margin:8px 0 24px}
+.ket-luan h2{margin:0 0 8px;font-size:15px;text-transform:uppercase;letter-spacing:.05em}
+.ket-luan ul{margin:0;padding-left:20px;display:grid;gap:4px}
+/* Ô chỉ số */
+.chi-so{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0}
+.o-so{background:var(--be-mat);border:1px solid var(--vien);padding:14px 16px;display:grid;gap:2px}
+.o-so .ten{color:var(--chu-phu);font-size:13px}
+.o-so .so{font-size:28px;font-weight:700;line-height:1.2}
+.o-so .doi{font-size:13px;color:var(--chu-phu)}
+.len-tot{color:var(--chu-tot);font-weight:600} .len-xau{color:var(--nguy-cap);font-weight:600}
+/* Thẻ trạng thái: luôn có biểu tượng + chữ */
+.the{display:inline-flex;align-items:center;gap:4px;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:600;border:1px solid currentColor}
+.the.tot{color:var(--chu-tot)} .the.canh-bao{color:#9a6a00} .the.nguy-cap{color:var(--nguy-cap)}
+/* Khung biểu đồ, bảng */
+.khung{background:var(--be-mat);border:1px solid var(--vien);padding:16px;margin:12px 0}
+.khung figcaption{font-size:13px;color:var(--chu-mo);margin-top:8px}
+.cuon{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;border-bottom:1px solid var(--vien);text-align:left}
+th{color:var(--chu-phu);font-weight:600;font-size:13px;background:var(--nen-nhat)}
+td.so,th.so{text-align:right}
+.chu-thich{position:fixed;pointer-events:none;background:var(--chu);color:var(--nen-trang);padding:6px 10px;font-size:13px;border-radius:4px;display:none;z-index:9}
+.cuoi{margin-top:40px;padding-top:12px;border-top:1px solid var(--vien);color:var(--chu-mo);font-size:12px;display:flex;flex-wrap:wrap;gap:6px 24px}
+:focus-visible{outline:2px solid var(--xanh);outline-offset:2px}
+@media print{body{background:#fff} .khung,.o-so{break-inside:avoid}}
+
+:root{--do-tet:#d03b3b;--vang-tet:#eda100}
+body{padding-bottom:120px}
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(237,161,0,.35),transparent 70%)}
+.hero .trang{padding-block:22px 28px;position:relative;z-index:1}
+.hero img{height:34px;width:auto;display:block}
+.hero h1{color:#fff;margin:18px 0 8px;font-size:clamp(26px,6vw,40px);font-weight:800;letter-spacing:-.01em}
+.hero h1 span{color:#ffd166}
+.hero p{margin:0;color:#dfe8ff;max-width:60ch}
+.han{display:inline-flex;gap:8px;align-items:center;margin-top:14px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:6px 12px;border-radius:999px;font-size:14px;font-weight:600}
+.buoc{display:flex;gap:8px;margin:18px 0 0;padding:0;list-style:none;flex-wrap:wrap}
+.buoc li{font-size:13px;color:#dfe8ff;display:flex;align-items:center;gap:6px}
+.buoc b{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#fff;color:var(--navy);font-size:12px}
+.the-khoi{background:var(--be-mat);border:1px solid var(--vien);border-radius:14px;padding:18px;margin:18px 0}
+.the-khoi h2{margin:0 0 4px;font-size:18px}
+.the-khoi .goi-y{margin:0 0 14px;color:var(--chu-phu);font-size:14px}
+label.o{display:block;font-weight:600;font-size:14px;margin:10px 0 4px}
+input[type=text]{width:100%;font:inherit;padding:11px 12px;border:1px solid var(--truc);border-radius:10px;background:var(--be-mat);color:var(--chu)}
+input[type=text]:focus{outline:2px solid var(--xanh);border-color:transparent}
+.chon-1{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.chon-1 label{display:flex;gap:8px;align-items:center;border:1px solid var(--vien);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:14px;background:var(--be-mat)}
+.chon-1 input{accent-color:var(--navy);width:18px;height:18px}
+.chon-1 label:has(input:checked){border-color:var(--navy);background:var(--nen-nhat);font-weight:600}
+.bat-buoc{color:var(--do-tet)}
+/* Danh mục */
+.loc{position:sticky;top:0;z-index:5;background:var(--nen-trang);padding:10px 0;margin:0 -2px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.loc::-webkit-scrollbar{display:none}
+.loc button{flex:none;font:inherit;font-size:14px;font-weight:600;border:1px solid var(--vien);background:var(--be-mat);color:var(--chu);padding:7px 14px;border-radius:999px;cursor:pointer}
+.loc button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.nhom h3{font-size:18px;margin:22px 0 2px;color:var(--nhan)}
+.nhom .phu{margin:0 0 12px;color:var(--chu-phu);font-size:14px}
+.luoi{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:640px){.luoi{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:960px){.luoi{grid-template-columns:repeat(4,1fr)}}
+.mon{background:var(--be-mat);border:2px solid var(--vien);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;position:relative;transition:border-color .15s,transform .15s}
+.mon.da-chon{border-color:var(--navy);box-shadow:0 4px 16px rgba(19,56,128,.18)}
+.mon.it-dung{opacity:.6}
+.mon .anh{aspect-ratio:1;background:#efe8df;cursor:pointer;display:block;width:100%;border:0;padding:0}
+.mon .anh img{width:100%;height:100%;object-fit:cover;display:block}
+.hang{position:absolute;top:8px;left:8px;background:var(--do-tet);color:#fff;font-weight:800;font-size:13px;padding:4px 10px;border-radius:999px;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.hang[hidden]{display:none}
+.mon .than{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.mon .ten{font-weight:700;font-size:15px;line-height:1.3}
+.mon .dong-phu{font-size:12px;color:var(--chu-phu);font-weight:600;text-transform:uppercase;letter-spacing:.03em}
+.mon .mo-ta{font-size:13.5px;line-height:1.5;color:var(--chu);margin:2px 0 8px}
+.mon .nut{margin-top:auto;display:flex;gap:6px}
+.nut-chon{flex:1;font:inherit;font-weight:700;font-size:14px;border:0;border-radius:10px;padding:9px 8px;background:var(--nen-nhat);color:var(--navy);cursor:pointer}
+.da-chon .nut-chon{background:var(--navy);color:#fff}
+.nut-it{font:inherit;font-size:12px;border:1px solid var(--vien);background:transparent;color:var(--chu-phu);border-radius:10px;padding:6px 8px;cursor:pointer;white-space:nowrap}
+.it-dung .nut-it{border-color:var(--chu-phu);color:var(--chu);font-weight:600}
+/* Khay dưới */
+.khay{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--be-mat);border-top:1px solid var(--vien);box-shadow:0 -6px 20px rgba(0,0,0,.08);padding:10px max(12px,3vw) calc(10px + env(safe-area-inset-bottom))}
+.khay .trong{max-width:1080px;margin:0 auto;display:flex;gap:8px;align-items:center}
+.o-hang{flex:1;min-width:0;display:flex;align-items:center;gap:6px;border:1.5px dashed var(--truc);border-radius:10px;padding:4px;height:52px;font-size:12px;color:var(--chu-mo)}
+.o-hang.co{border-style:solid;border-color:var(--navy);color:var(--chu)}
+.o-hang img{width:42px;height:42px;border-radius:7px;object-fit:cover;flex:none}
+.o-hang .so{flex:none;width:20px;text-align:center;font-weight:800;color:var(--do-tet)}
+.o-hang .t{overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.25}
+.o-hang button{flex:none;border:0;background:none;color:var(--chu-mo);font-size:18px;cursor:pointer;padding:0 4px;margin-left:auto}
+.khay .xong{flex:none;font:inherit;font-weight:700;border:0;border-radius:10px;padding:0 14px;height:52px;background:var(--do-tet);color:#fff;cursor:pointer}
+.khay .xong:disabled{background:var(--truc);cursor:default}
+@media(max-width:520px){.o-hang .t{display:none}.o-hang{justify-content:center}.o-hang button{margin-left:0}}
+/* Gửi */
+.tom-tat{display:grid;gap:8px;margin:0 0 12px;padding:0;list-style:none}
+.tom-tat li{display:flex;gap:10px;align-items:center;font-size:14px}
+.tom-tat img{width:44px;height:44px;border-radius:8px;object-fit:cover}
+.tom-tat b{color:var(--do-tet);min-width:72px}
+.tom-tat .len{flex:none;font:inherit;font-weight:700;border:1px solid var(--vien);background:var(--be-mat);color:var(--navy);border-radius:8px;width:36px;height:36px;cursor:pointer}
+.gui{width:100%;font:inherit;font-size:17px;font-weight:800;border:0;border-radius:12px;padding:14px;background:var(--do-tet);color:#fff;cursor:pointer}
+.gui:disabled{opacity:.6;cursor:default}
+.loi{color:var(--do-tet);font-size:14px;font-weight:600;min-height:1.2em;margin:8px 0 0}
+.ghi-chu{font-size:13px;color:var(--chu-phu);margin:12px 0 0}
+.an{position:absolute;left:-9999px}
+.bao{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--chu);color:var(--nen-trang);padding:10px 16px;border-radius:10px;font-size:14px;z-index:30;opacity:0;pointer-events:none;transition:opacity .2s;max-width:90vw;text-align:center}
+.bao.hien{opacity:1}
+.cam-on{position:fixed;inset:0;z-index:40;background:var(--navy);color:#fff;display:grid;place-items:center;padding:24px;text-align:center}
+.cam-on[hidden]{display:none}
+.cam-on h2{color:#fff;font-size:28px;margin:12px 0}
+.cam-on p{color:#dfe8ff;margin:0 auto 8px}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="trang">
+    <img src="logo-trang.png" alt="30Shine">
+    <h1>Chọn món cho <span>Hộp Tết nhà 30Shine</span></h1>
+    <p>Hộp Tết năm nay gồm sản phẩm nhà 30Shine và một ít đồ Tết. Trước khi đóng hộp, HCNS muốn hỏi ý bạn: chọn tối đa 3 món bạn thích nhất, xếp theo thứ tự ưu tiên.</p>
+    <div class="han">Hạn trả lời: 17h Thứ Năm 07/01/2027 · khoảng 2 phút</div>
+    <ul class="buoc"><li><b>1</b>Cho HCNS biết bạn là ai</li><li><b>2</b>Chọn tối đa 3 món</li><li><b>3</b>Gửi</li></ul>
+  </div>
+</header>
+
+<main class="trang">
+<form id="form" novalidate>
+  <p class="an"><label>Bỏ trống ô này <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+  <input type="hidden" name="uu_tien_1"><input type="hidden" name="uu_tien_2"><input type="hidden" name="uu_tien_3"><input type="hidden" name="it_dung">
+
+  <section class="the-khoi">
+    <h2>1. Bạn là ai?</h2>
+    <p class="goi-y">HCNS cần tên để xếp đúng hộp cho bạn.</p>
+    <label class="o" for="ho_ten">Họ và tên <span class="bat-buoc">*</span></label>
+    <input type="text" id="ho_ten" name="ho_ten" autocomplete="name" required placeholder="Ví dụ: Nguyễn Văn An">
+    <label class="o" for="id_nhan_su">ID nhân sự <span class="bat-buoc">*</span></label>
+    <input type="text" id="id_nhan_su" name="id_nhan_su" required inputmode="text" autocomplete="off" placeholder="Mã nhân sự của bạn">
+    <label class="o" for="bo_phan">Bộ phận làm việc <span class="bat-buoc">*</span></label>
+    <input type="text" id="bo_phan" name="bo_phan" required placeholder="Ví dụ: Tài chính - Kế toán">
+    <label class="o" style="margin-top:16px">Thường quà Tết nhận về, bạn làm gì với nó? <span class="bat-buoc">*</span></label>
+    <div class="chon-1">
+      <label><input type="radio" name="cach_dung" value="Tự dùng" required>Tự dùng</label>
+      <label><input type="radio" name="cach_dung" value="Mang về cho gia đình">Mang về cho gia đình</label>
+      <label><input type="radio" name="cach_dung" value="Tặng người thân, bạn bè">Tặng người thân, bạn bè</label>
+      <label><input type="radio" name="cach_dung" value="Tùy món">Tùy món</label>
+    </div>
+  </section>
+
+  <section class="the-khoi" id="danh-muc">
+    <h2>2. Chọn tối đa 3 món bạn thích nhất</h2>
+    <p class="goi-y">Món bấm đầu tiên là <b>Ưu tiên 1</b>, rồi Ưu tiên 2, Ưu tiên 3. Chọn 1, 2 hay 3 món đều được, nhưng không quá 3. Bấm lại để bỏ chọn; muốn đổi thứ tự thì dùng nút ↑ ở phần 3. Món nào bạn ít dùng thì bấm <b>"Ít dùng"</b> (tối đa 2 món) để HCNS tránh bỏ vào hộp của bạn.</p>
+    <nav class="loc" id="loc" aria-label="Lọc theo nhóm"></nav>
+    <div id="cac-nhom"></div>
+  </section>
+
+  <section class="the-khoi" id="phan-gui">
+    <h2>3. Xem lại và gửi</h2>
+    <ul class="tom-tat" id="tom-tat"></ul>
+    <p class="goi-y" id="tom-tat-it"></p>
+    <p class="ghi-chu">HCNS xét lần lượt từ món Ưu tiên 1 xuống Ưu tiên 3. Mỗi món có số lượng nhất định và các hộp cần giữ giá trị gần như nhau, nên hộp của bạn có thể có món khác cùng nhóm. Câu trả lời chỉ dùng để xếp hộp.</p>
+    <button type="submit" class="gui" id="gui">Gửi lựa chọn của tôi</button>
+    <p class="loi" id="loi" role="alert"></p>
+    <p class="ghi-chu">Muốn nhắn riêng về Hộp Tết, bạn nhắn phòng HCNS trên Lark.</p>
+  </section>
+</form>
+</main>
+
+<div class="khay" aria-label="Món đã chọn">
+  <div class="trong">
+    <div class="o-hang" id="o1"></div><div class="o-hang" id="o2"></div><div class="o-hang" id="o3"></div>
+    <button type="button" class="xong" id="xong" disabled>Xong</button>
+  </div>
+</div>
+<div class="bao" id="bao" role="status"></div>
+<div class="cam-on" id="cam-on" hidden>
+  <div>
+    <img src="logo-trang.png" alt="30Shine" style="height:40px">
+    <h2>Cảm ơn bạn!</h2>
+    <p>HCNS đã nhận ý kiến và sẽ nhìn vào đó khi xếp hộp của bạn.</p>
+    <p>Chúc bạn và gia đình một cái Tết thật vui.</p>
+  </div>
+</div>
+
+<script>
+const DATA = {"nhom": [{"id": "tra", "ten": "Trà ngon ngày Tết", "phu": "Pha một ấm, cả nhà ngồi lại với nhau"}, {"id": "cham", "ten": "Chăm bản thân", "phu": "Đồ công nghệ nhỏ cho mặt, răng, tóc gọn gàng"}, {"id": "kinh", "ten": "Kính thời trang", "phu": "Nhiều kiểu, nhiều màu, chọn đúng cái hợp mặt bạn"}, {"id": "mac", "ten": "Mặc và mang theo", "phu": "Áo, túi, tất cho ngày đi chơi Tết"}, {"id": "nha", "ten": "Ở nhà và ở văn phòng", "phu": "Đồ dùng hằng ngày, xài là thấy thương"}], "mon": [{"id": "T1", "nhom": "tra", "ten": "Bạch trà Phúc Kiến", "phu": "Trà trắng", "mota": "Trà trắng vị thanh, nhẹ nhàng. Pha mời bố mẹ sáng mùng Một là được khen ngay.", "anh": "anh/tra.jpg"}, {"id": "T2", "nhom": "tra", "ten": "Bạch trà trần bì · loại 1", "phu": "Trà trắng ủ vỏ quýt", "mota": "Bạch trà ủ cùng vỏ quýt khô, thơm dịu, hậu ngọt. Hợp ấm trà sau bữa cơm Tết nhiều thịt mỡ.", "anh": "anh/tra.jpg"}, {"id": "T3", "nhom": "tra", "ten": "Bạch trà trần bì · loại 2", "phu": "Trà trắng ủ vỏ quýt", "mota": "Thêm một phiên bản bạch trà vỏ quýt. Ai mê trần bì thì xếp cả hai loại cho chắc.", "anh": "anh/tra.jpg"}, {"id": "T4", "nhom": "tra", "ten": "Trà Thạch Hoa Vũ Di Sơn", "phu": "Trà núi Vũ Di", "mota": "Trà từ vùng núi Vũ Di nổi tiếng. Mang biếu ông bà, mới nghe tên đã thấy sang.", "anh": "anh/tra.jpg"}, {"id": "T5", "nhom": "tra", "ten": "Trà đen Phúc Kiến", "phu": "Trà đen", "mota": "Vị đậm, nước màu hổ phách. Uống nóng cũng ngon, tự pha trà sữa cũng hợp.", "anh": "anh/tra.jpg"}, {"id": "T6", "nhom": "tra", "ten": "Trà Bích Nhài", "phu": "Trà ướp hoa nhài", "mota": "Mở nắp là thơm cả phòng. Dành cho người thích vị nhẹ, hương hoa.", "anh": "anh/tra.jpg"}, {"id": "C1", "nhom": "cham", "ten": "Máy rửa mặt Halio", "phu": "Màu xám khói", "mota": "Đầu silicon rung nhẹ, vừa rửa vừa massage. Mặt sạch, sáng sủa đi chúc Tết.", "anh": "anh/c1.jpg"}, {"id": "C2", "nhom": "cham", "ten": "Máy rửa mặt Halio", "phu": "Màu xanh da trời", "mota": "Đầu silicon rung nhẹ, vừa rửa vừa massage. Bản xanh trong trẻo, nhìn là muốn rửa mặt.", "anh": "anh/c2.jpg"}, {"id": "C3", "nhom": "cham", "ten": "Máy rửa mặt Halio", "phu": "Màu vàng mù tạt", "mota": "Đầu silicon rung nhẹ, vừa rửa vừa massage. Màu vàng rực, hợp không khí Tết.", "anh": "anh/c3.jpg"}, {"id": "C4", "nhom": "cham", "ten": "Bàn chải điện Halio SmartClean", "phu": "Bàn chải điện", "mota": "Máy rung đều, chải đủ lâu. Bạn chỉ việc cầm, phần còn lại máy lo.", "anh": "anh/c4.jpg"}, {"id": "C5", "nhom": "cham", "ten": "Bàn chải điện Halio PRO", "phu": "Bản làm trắng răng", "mota": "Bản PRO dòng làm trắng. Răng sạch bóng, sẵn sàng cho mùa ảnh Tết.", "anh": "anh/c5.jpg"}, {"id": "C6", "nhom": "cham", "ten": "Máy tăm nước Halio", "phu": "Cầm tay, không dây", "mota": "Tia nước làm sạch kẽ răng. Sau mấy bữa thịt kho, giò chả là thấy cần ngay.", "anh": "anh/c6.jpg"}, {"id": "C7", "nhom": "cham", "ten": "Máy tỉa lông mũi", "phu": "Nhỏ gọn, bỏ túi", "mota": "Tỉa gọn trong vài giây. Chi tiết nhỏ, phong độ lớn.", "anh": "anh/c7.jpg"}, {"id": "K01", "nhom": "kinh", "ten": "Kính phi công", "phu": "Gọng đen · tròng đen", "mota": "Dáng phi công kinh điển. Đeo vào là thấy mình như nam chính phim hành động.", "anh": "anh/k01.jpg"}, {"id": "K02", "nhom": "kinh", "ten": "Kính kẹp tròng 2 trong 1", "phu": "Gọng đen · tròng đen", "mota": "Một gọng hai kiểu: cài lớp tròng kẹp xuống là kính râm, lật lên là kính thường.", "anh": "anh/k02.jpg"}, {"id": "K03", "nhom": "kinh", "ten": "Kính vuông bản to", "phu": "Gọng đen · tròng nâu trà", "mota": "Gọng vuông bản to, đeo lên là có thần thái, khỏi cần tạo dáng.", "anh": "anh/k03.jpg"}, {"id": "K04", "nhom": "kinh", "ten": "Kính vuông bản to", "phu": "Gọng đen · tròng đen", "mota": "Gọng vuông bản to, đeo lên là có thần thái, khỏi cần tạo dáng.", "anh": "anh/k04.jpg"}, {"id": "K05", "nhom": "kinh", "ten": "Kính vuông bản to", "phu": "Gọng nâu · tròng nâu", "mota": "Gọng vuông bản to, đeo lên là có thần thái, khỏi cần tạo dáng.", "anh": "anh/k05.jpg"}, {"id": "K06", "nhom": "kinh", "ten": "Kính vuông bản to", "phu": "Gọng xám · tròng đen", "mota": "Gọng vuông bản to, đeo lên là có thần thái, khỏi cần tạo dáng.", "anh": "anh/k06.jpg"}, {"id": "K07", "nhom": "kinh", "ten": "Kính vuông bo góc", "phu": "Gọng đen · tròng đen", "mota": "Vuông nhưng bo mềm ở góc, hợp với hầu hết khuôn mặt.", "anh": "anh/k07.jpg"}, {"id": "K08", "nhom": "kinh", "ten": "Kính vuông bo góc", "phu": "Gọng xám · tròng đen", "mota": "Vuông nhưng bo mềm ở góc, hợp với hầu hết khuôn mặt.", "anh": "anh/k08.jpg"}, {"id": "K09", "nhom": "kinh", "ten": "Kính vuông bo góc", "phu": "Gọng nâu · tròng nâu trà", "mota": "Vuông nhưng bo mềm ở góc, hợp với hầu hết khuôn mặt.", "anh": "anh/k09.jpg"}, {"id": "K10", "nhom": "kinh", "ten": "Kính vuông thanh lịch", "phu": "Gọng đen · tròng đen", "mota": "Đi làm hay đi chơi đều hợp. Không lố, không nhạt.", "anh": "anh/k10.jpg"}, {"id": "K11", "nhom": "kinh", "ten": "Kính vuông thanh lịch", "phu": "Gọng nâu · tròng nâu trà", "mota": "Đi làm hay đi chơi đều hợp. Không lố, không nhạt.", "anh": "anh/k11.jpg"}, {"id": "K12", "nhom": "kinh", "ten": "Kính vuông thanh lịch", "phu": "Gọng nâu · tròng đen", "mota": "Đi làm hay đi chơi đều hợp. Không lố, không nhạt.", "anh": "anh/k12.jpg"}, {"id": "K13", "nhom": "kinh", "ten": "Kính vuông thanh lịch", "phu": "Gọng đen hoa văn · tròng đen", "mota": "Đi làm hay đi chơi đều hợp. Không lố, không nhạt.", "anh": "anh/k13.jpg"}, {"id": "K14", "nhom": "kinh", "ten": "Kính chữ nhật cổ điển", "phu": "Gọng nâu · tròng đen", "mota": "Gọng chữ nhật hơi hướng cổ điển, đi với sơ mi là chuẩn bài.", "anh": "anh/k14.jpg"}, {"id": "K15", "nhom": "kinh", "ten": "Kính chữ nhật cổ điển", "phu": "Gọng đen · tròng đen", "mota": "Gọng chữ nhật hơi hướng cổ điển, đi với sơ mi là chuẩn bài.", "anh": "anh/k15.jpg"}, {"id": "K16", "nhom": "kinh", "ten": "Kính chữ nhật cổ điển", "phu": "Gọng nâu · tròng nâu", "mota": "Gọng chữ nhật hơi hướng cổ điển, đi với sơ mi là chuẩn bài.", "anh": "anh/k16.jpg"}, {"id": "K17", "nhom": "kinh", "ten": "Kính tròn bo mềm", "phu": "Gọng đen · tròng nâu", "mota": "Dáng tròn nhẹ, mặt trông hiền và trẻ ra vài tuổi.", "anh": "anh/k17.jpg"}, {"id": "K18", "nhom": "kinh", "ten": "Kính tròn bo mềm", "phu": "Gọng xám · tròng đen", "mota": "Dáng tròn nhẹ, mặt trông hiền và trẻ ra vài tuổi.", "anh": "anh/k18.jpg"}, {"id": "K19", "nhom": "kinh", "ten": "Kính vuông retro", "phu": "Gọng đen · tròng đen · mẫu 1", "mota": "Chất retro, chụp ảnh du xuân lên hình rất ăn.", "anh": "anh/k19.jpg"}, {"id": "K20", "nhom": "kinh", "ten": "Kính vuông retro", "phu": "Gọng đen · tròng đen · mẫu 2", "mota": "Chất retro, chụp ảnh du xuân lên hình rất ăn.", "anh": "anh/k20.jpg"}, {"id": "K21", "nhom": "kinh", "ten": "Kính vuông retro", "phu": "Gọng đen · tròng nâu", "mota": "Chất retro, chụp ảnh du xuân lên hình rất ăn.", "anh": "anh/k21.jpg"}, {"id": "M1", "nhom": "mac", "ten": "Áo thun Vichy Dercos", "phu": "Áo thun đen", "mota": "Lưng áo in chữ \"Chấn động\" to đùng. Mặc đi chơi Tết kiểu gì cũng có người hỏi.", "anh": "anh/m1.jpg"}, {"id": "M2", "nhom": "mac", "ten": "Túi nhỏ G.G.G", "phu": "Có quai đeo cổ tay", "mota": "Họa tiết vui mắt. Tai nghe, sạc, son dưỡng vào hết một chỗ, khỏi lục balo.", "anh": "anh/m2.jpg"}, {"id": "M3", "nhom": "mac", "ten": "Tất cotton Inshine · mẫu 1", "phu": "Tất sợi cotton", "mota": "Êm chân, thoáng. Đi giày chúc Tết cả ngày không lo bí.", "anh": "anh/m3.jpg"}, {"id": "M4", "nhom": "mac", "ten": "Tất cotton Inshine · mẫu 2", "phu": "Tất sợi cotton", "mota": "Êm chân, thoáng. Thêm một mẫu nữa cho người thích đổi màu mỗi ngày.", "anh": "anh/m4.jpg"}, {"id": "N1", "nhom": "nha", "ten": "Chăn văn phòng xếp gọn", "phu": "Chăn mỏng cuộn gọn", "mota": "Ngủ trưa ở văn phòng hay cuộn mình xem phim ở nhà đều ấm. Gấp lại nhỏ xíu.", "anh": "anh/n1.jpg"}, {"id": "N2", "nhom": "nha", "ten": "Khăn quấn tóc lông cừu", "phu": "Khăn gội đầu", "mota": "Quấn tóc ngay sau khi gội, hút nước nhanh, bớt thời gian ngồi sấy.", "anh": "anh/n2.jpg"}, {"id": "N3", "nhom": "nha", "ten": "Mũ tắm trùm đầu", "phu": "Mũ tắm", "mota": "Tóc vừa tạo kiểu xong vẫn đi tắm được, tóc khô, nếp vẫn còn.", "anh": "anh/n3.jpg"}, {"id": "N4", "nhom": "nha", "ten": "Lược chải tóc bán nguyệt", "phu": "Lược tạo kiểu", "mota": "Dáng bán nguyệt, chải tạo phồng nhanh. Tóc vào nếp trước khi ra đường.", "anh": "anh/n4.jpg"}, {"id": "N5", "nhom": "nha", "ten": "Dép đi trong nhà", "phu": "Dép thun xám", "mota": "Êm, nhẹ, xỏ vào là thấy mình đang được nghỉ Tết.", "anh": "anh/n5.jpg"}]};
+// Hộp nhận câu trả lời: Google Form của HCNS (1 câu hỏi dạng Đoạn). Điền khi có link form.
+const GF = { url: "@@GF_URL@@", entry: "@@GF_ENTRY@@" };
+const $ = s => document.querySelector(s);
+const byId = Object.fromEntries(DATA.mon.map(m => [m.id, m]));
+const KEY = "hop-tet-2027-nhap";
+let hang = [], it = [];
+try { const s = JSON.parse(localStorage.getItem(KEY) || "{}"); hang = (s.hang||[]).filter(x=>byId[x]).slice(0,3); it = (s.it||[]).filter(x=>byId[x] && !hang.includes(x)).slice(0,2); } catch(e) {}
+const luu = () => { try { localStorage.setItem(KEY, JSON.stringify({hang, it})); } catch(e) {} };
+const nhan = m => m.id + " · " + m.ten + " · " + m.phu;
+
+function el(tag, attrs = {}, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "class") e.className = v; else if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else e.setAttribute(k, v);
+  }
+  for (const k of kids) if (k != null) e.append(k);
+  return e;
+}
+
+// Bộ lọc + danh mục
+const loc = $("#loc"), cacNhom = $("#cac-nhom");
+const nutLoc = [el("button", {type:"button","aria-pressed":"true","data-n":"*"}, "Tất cả")];
+DATA.nhom.forEach(n => nutLoc.push(el("button", {type:"button","aria-pressed":"false","data-n":n.id}, n.ten)));
+nutLoc.forEach(b => { b.addEventListener("click", () => {
+  nutLoc.forEach(x => x.setAttribute("aria-pressed", x === b));
+  document.querySelectorAll(".nhom").forEach(s => s.hidden = !(b.dataset.n === "*" || s.dataset.n === b.dataset.n));
+  $("#danh-muc").scrollIntoView({behavior:"smooth"});
+}); loc.append(b); });
+
+const the = {};
+DATA.nhom.forEach(n => {
+  const luoi = el("div", {class:"luoi"});
+  DATA.mon.filter(m => m.nhom === n.id).forEach(m => {
+    const huy = el("span", {class:"hang", hidden:""});
+    const nutChon = el("button", {type:"button", class:"nut-chon", onclick:() => chon(m.id)}, "Chọn");
+    const nutIt = el("button", {type:"button", class:"nut-it", onclick:() => itDung(m.id)}, "Ít dùng");
+    const c = el("article", {class:"mon"},
+      el("button", {type:"button", class:"anh", "aria-label":"Chọn " + m.ten, onclick:() => chon(m.id)}, el("img", {src:m.anh, alt:m.ten + ", " + m.phu, loading:"lazy", width:"560", height:"560"})),
+      huy,
+      el("div", {class:"than"}, el("div", {class:"dong-phu"}, m.phu), el("div", {class:"ten"}, m.ten), el("p", {class:"mo-ta"}, m.mota), el("div", {class:"nut"}, nutChon, nutIt)));
+    the[m.id] = {c, huy, nutChon, nutIt};
+    luoi.append(c);
+  });
+  cacNhom.append(el("section", {class:"nhom", "data-n":n.id}, el("h3", {}, n.ten), el("p", {class:"phu"}, n.phu), luoi));
+});
+
+function bao(t) { const b = $("#bao"); b.textContent = t; b.classList.add("hien"); clearTimeout(bao.t); bao.t = setTimeout(() => b.classList.remove("hien"), 2600); }
+function chon(id) {
+  const i = hang.indexOf(id);
+  if (i >= 0) hang.splice(i, 1);
+  else if (hang.length >= 3) { bao("Bạn đã chọn đủ 3 món. Bỏ bớt một món ở thanh dưới rồi chọn món khác nhé."); return; }
+  else { hang.push(id); it = it.filter(x => x !== id); bao("Đã chọn làm Ưu tiên " + hang.length + (hang.length === 3 ? ". Đủ 3 món rồi, bấm Xong để gửi." : "")); }
+  ve();
+}
+function itDung(id) {
+  const i = it.indexOf(id);
+  if (i >= 0) it.splice(i, 1);
+  else if (it.length >= 2) { bao("Chỉ đánh dấu tối đa 2 món ít dùng thôi nhé."); return; }
+  else { it.push(id); hang = hang.filter(x => x !== id); }
+  ve();
+}
+function ve() {
+  for (const [id, t] of Object.entries(the)) {
+    const h = hang.indexOf(id), x = it.includes(id);
+    t.c.classList.toggle("da-chon", h >= 0); t.c.classList.toggle("it-dung", x);
+    t.huy.hidden = h < 0; t.huy.textContent = "Ưu tiên " + (h + 1);
+    t.nutChon.textContent = h >= 0 ? "Bỏ chọn" : "Chọn";
+    t.nutIt.textContent = x ? "Bỏ ít dùng" : "Ít dùng";
+  }
+  [1,2,3].forEach(k => {
+    const o = $("#o" + k), id = hang[k-1]; o.replaceChildren(); o.classList.toggle("co", !!id);
+    if (id) { const m = byId[id]; o.append(el("span", {class:"so"}, String(k)), el("img", {src:m.anh, alt:""}), el("span", {class:"t"}, m.ten), el("button", {type:"button", "aria-label":"Bỏ " + m.ten, onclick:() => chon(id)}, "×")); }
+    else o.append(el("span", {class:"so"}, String(k)), el("span", {class:"t"}, "Ưu tiên " + k));
+  });
+  $("#xong").disabled = hang.length < 1;
+  const tt = $("#tom-tat"); tt.replaceChildren();
+  if (!hang.length) tt.append(el("li", {}, "Bạn chưa chọn món nào. Kéo lên phần 2 để chọn nhé."));
+  hang.forEach((id, k) => { const m = byId[id]; tt.append(el("li", {}, el("b", {}, "Ưu tiên " + (k+1)), el("img", {src:m.anh, alt:""}), el("span", {style:"flex:1"}, m.ten + " · " + m.phu), k ? el("button", {type:"button", class:"len", "aria-label":"Đưa " + m.ten + " lên trên", onclick:() => { [hang[k-1], hang[k]] = [hang[k], hang[k-1]]; ve(); }}, "↑") : null)); });
+  $("#tom-tat-it").textContent = it.length ? "Món bạn ít dùng: " + it.map(id => byId[id].ten + " (" + byId[id].phu + ")").join("; ") : "";
+  const f = $("#form");
+  [1,2,3].forEach(k => f.elements["uu_tien_" + k].value = hang[k-1] ? nhan(byId[hang[k-1]]) : "");
+  f.elements.it_dung.value = it.map(id => nhan(byId[id])).join(" + ");
+  luu();
+}
+$("#xong").addEventListener("click", () => $("#phan-gui").scrollIntoView({behavior:"smooth"}));
+
+$("#form").addEventListener("submit", async ev => {
+  ev.preventDefault();
+  const f = ev.target, loi = $("#loi"); loi.textContent = "";
+  if (!f.ho_ten.value.trim() || !f.id_nhan_su.value.trim() || !f.bo_phan.value.trim() || !f.querySelector("[name=cach_dung]:checked")) {
+    loi.textContent = "Bạn điền giúp HCNS họ tên, ID nhân sự, bộ phận làm việc và câu \"quà Tết nhận về bạn làm gì\" ở phần 1 nhé.";
+    f.querySelector("section").scrollIntoView({behavior:"smooth"}); return;
+  }
+  if (hang.length < 1) { loi.textContent = "Bạn chọn ít nhất 1 món (tối đa 3 món) giúp HCNS nhé."; $("#danh-muc").scrollIntoView({behavior:"smooth"}); return; }
+  const nut = $("#gui"); nut.disabled = true; nut.textContent = "Đang gửi...";
+  try {
+    if (f.elements["bot-field"].value) throw new Error("bot");
+    if (!GF.url.startsWith("https://")) { loi.textContent = "Trang đang chạy thử, chưa nhận câu trả lời. HCNS sẽ báo khi mở khảo sát."; nut.disabled = false; nut.textContent = "Gửi lựa chọn của tôi"; return; }
+    const g = n => (f.elements[n].value || "").replace(/\|/g, "/").trim();
+    const dong = ["Họ tên: " + g("ho_ten"), "ID: " + g("id_nhan_su"), "Bộ phận: " + g("bo_phan"),
+      "Quà Tết thường: " + f.querySelector("[name=cach_dung]:checked").value,
+      "Ưu tiên 1: " + g("uu_tien_1"), "Ưu tiên 2: " + g("uu_tien_2"), "Ưu tiên 3: " + g("uu_tien_3"),
+      "Ít dùng: " + g("it_dung")].join(" | ");
+    const body = new URLSearchParams(); body.append(GF.entry, dong);
+    await fetch(GF.url, {method:"POST", mode:"no-cors", body});
+    try { localStorage.removeItem(KEY); } catch(e) {}
+    $("#cam-on").hidden = false; window.scrollTo(0, 0);
+  } catch (e) {
+    loi.textContent = "Chưa gửi được, bạn kiểm tra mạng rồi bấm Gửi lại nhé. Lựa chọn của bạn vẫn được giữ.";
+    nut.disabled = false; nut.textContent = "Gửi lựa chọn của tôi";
+  }
+});
+ve();
+</script>
+</body>
+</html>

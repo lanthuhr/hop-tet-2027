@@ -192,7 +192,6 @@ input[type=text]:focus{outline:2px solid var(--xanh);border-color:transparent}
 
   <section class="the-khoi">
     <h2>1. Bạn là ai?</h2>
-    <p class="goi-y">HCNS cần tên để xếp đúng hộp cho bạn.</p>
     <label class="o" for="ho_ten">Họ và tên <span class="bat-buoc">*</span></label>
     <input type="text" id="ho_ten" name="ho_ten" autocomplete="name" required placeholder="Ví dụ: Nguyễn Văn An">
     <label class="o" for="id_nhan_su">ID nhân sự <span class="bat-buoc">*</span></label>
@@ -210,7 +209,7 @@ input[type=text]:focus{outline:2px solid var(--xanh);border-color:transparent}
 
   <section class="the-khoi" id="danh-muc">
     <h2>2. Chọn tối đa 3 món bạn thích nhất</h2>
-    <p class="goi-y">Món bấm đầu tiên là <b>Ưu tiên 1</b>, rồi Ưu tiên 2, Ưu tiên 3. Chọn 1, 2 hay 3 món đều được, nhưng không quá 3. Bấm lại để bỏ chọn; muốn đổi thứ tự thì dùng nút ↑ ở phần 3. Món nào bạn ít dùng thì bấm <b>"Ít dùng"</b> (tối đa 2 món) để HCNS tránh bỏ vào hộp của bạn.</p>
+    <p class="goi-y">Món bấm đầu tiên là <b>Ưu tiên 1</b>, rồi Ưu tiên 2, Ưu tiên 3. Chọn 1, 2 hay 3 món đều được, nhưng không quá 3. Bấm lại để bỏ chọn; muốn đổi thứ tự thì dùng nút ↑ ở phần 3.</p>
     <nav class="loc" id="loc" aria-label="Lọc theo nhóm"></nav>
     <div id="cac-nhom"></div>
   </section>
@@ -222,7 +221,6 @@ input[type=text]:focus{outline:2px solid var(--xanh);border-color:transparent}
     <p class="ghi-chu">HCNS xét lần lượt từ món Ưu tiên 1 xuống Ưu tiên 3. Mỗi món có số lượng nhất định và các hộp cần giữ giá trị gần như nhau, nên hộp của bạn có thể có món khác cùng nhóm. Câu trả lời chỉ dùng để xếp hộp.</p>
     <button type="submit" class="gui" id="gui">Gửi lựa chọn của tôi</button>
     <p class="loi" id="loi" role="alert"></p>
-    <p class="ghi-chu">Muốn nhắn riêng về Hộp Tết, bạn nhắn phòng HCNS trên Lark.</p>
   </section>
 </form>
 </main>
